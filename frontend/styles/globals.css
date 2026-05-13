@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── shadcn/ui CSS variables ── */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 242 80% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 242 80% 60%;
+    --radius: 0.5rem;
+  }
+}
+
+/* CSS Custom Property Defaults - Fallback values before GlobalStyleInjector runs */
+:root {
+  --theme-primary-color: #2563eb;
+  --theme-secondary-color: #64748b;
+  --theme-accent-color: #f59e0b;
+  --theme-background-color: #ffffff;
+  --theme-text-color: #1a1a1a;
+  --theme-font-family: Inter, system-ui, -apple-system, sans-serif;
+  --theme-heading-font-family: var(--theme-font-family);
+  --theme-border-radius: 8px;
+}
+
+/* CSS Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--theme-background-color);
+  color: var(--theme-text-color);
+  font-family: var(--theme-font-family);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--theme-heading-font-family);
+  line-height: 1.2;
+  color: var(--theme-text-color);
+}
+
+a {
+  color: var(--theme-primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Utility classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--theme-border-radius);
+  font-family: var(--theme-font-family);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: var(--theme-primary-color);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: var(--theme-secondary-color);
+  color: #ffffff;
+}
+
+.section {
+  width: 100%;
+}
+
+/* Preview mode banner */
+.preview-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  background: #1e293b;
+  color: #f1f5f9;
+  text-align: center;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-family: monospace;
+}
+
+.preview-content-offset {
+  margin-top: 2.5rem;
+}

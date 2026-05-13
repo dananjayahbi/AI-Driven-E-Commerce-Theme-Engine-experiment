@@ -1,0 +1,109 @@
+{
+  "json_config": {
+    "theme_metadata": {
+      "name": "Test E-Commerce Theme",
+      "industry": "fashion",
+      "mood": "modern",
+      "global_styles": {
+        "primary_color": "#6366f1",
+        "secondary_color": "#8b5cf6",
+        "accent_color": "#f59e0b",
+        "background_color": "#ffffff",
+        "text_color": "#111827",
+        "font_family": "Inter, sans-serif",
+        "heading_font_family": "Inter, sans-serif",
+        "border_radius": "10px"
+      }
+    },
+    "layout": {
+      "home_page": [
+        {
+          "type": "AnnouncementBar",
+          "id": "announcement-1",
+          "props": {
+            "message": "Free shipping on orders over $50!",
+            "link_text": "Shop Now",
+            "link_url": "/shop"
+          }
+        },
+        {
+          "type": "NavigationHeader",
+          "id": "nav-1",
+          "props": {
+            "logo_text": "StyleShop",
+            "menu_links": [
+              {"label": "Home", "url": "/"},
+              {"label": "Shop", "url": "/shop"}
+            ],
+            "show_search": true,
+            "show_cart": true,
+            "sticky": true
+          }
+        },
+        {
+          "type": "HeroBanner",
+          "id": "hero-1",
+          "props": {
+            "headline": "Discover Your Style",
+            "subheadline": "Curated fashion collections for the modern individual",
+            "cta_text": "Shop Now",
+            "cta_url": "/shop",
+            "image_query": "elegant fashion clothing store modern minimal",
+            "text_alignment": "center",
+            "overlay_opacity": 0.45,
+            "height": "tall"
+          }
+        },
+        {
+          "type": "FeaturedProducts",
+          "id": "products-1",
+          "props": {
+            "title": "Best Sellers",
+            "grid_columns": 4,
+            "data_source": "best_sellers",
+            "max_items": 8,
+            "show_add_to_cart": true
+          }
+        },
+        {
+          "type": "TrustBadges",
+          "id": "trust-1",
+          "props": {
+            "badges": [
+              {"label": "Free Shipping", "icon": "truck", "description": "On orders over $50"},
+              {"label": "Secure Payment", "icon": "lock", "description": "SSL encrypted"},
+              {"label": "Easy Returns", "icon": "refresh", "description": "30-day returns"},
+              {"label": "Top Rated", "icon": "star", "description": "4.9/5 stars"}
+            ],
+            "layout": "row"
+          }
+        },
+        {
+          "type": "Footer",
+          "id": "footer-1",
+          "props": {
+            "columns": [
+              {
+                "heading": "Shop",
+                "links": [
+                  {"label": "New Arrivals", "url": "/new"},
+                  {"label": "Sale", "url": "/sale"}
+                ]
+              },
+              {
+                "heading": "Help",
+                "links": [
+                  {"label": "FAQ", "url": "/faq"},
+                  {"label": "Returns", "url": "/returns"}
+                ]
+              }
+            ],
+            "copyright_text": "2026 StyleShop. All rights reserved.",
+            "show_social_icons": true,
+            "social_platforms": ["instagram", "facebook", "twitter"]
+          }
+        }
+      ]
+    }
+  }
+}
